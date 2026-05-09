@@ -429,3 +429,77 @@ body{
     animation-range: 10% 50%;
 }
 
+@media (max-width: 1024px) {
+
+  .inicio, .texto-prin, .leyes {
+    width: 90%;
+    height: auto;
+  }
+  
+  .pub-privada {
+    width: 80vw;
+  }
+}
+
+@media (max-width: 768px) {
+
+
+
+  .titulo h1 {
+    font-size: 2.2rem; 
+  }
+  
+  .titulo img {
+    width: 80%; 
+    height: auto;
+  }
+
+
+  .inicio-td, 
+  .institutos, 
+  .card-problemas, 
+  .cards-soluciones {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+  }
+
+
+  .inicio, .texto-prin, .leyes, .instituto, .pub-privada, .impor-salud {
+    width: 90% !important; 
+    height: auto; 
+    max-width: none;
+  }
+
+  .vent-des {
+    flex-direction: column; 
+    width: 100%;
+  }
+
+  .ventajas, .desventaja, .problema, .solucion {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .problema img, .solucion img {
+    width: 60px; 
+  }
+
+
+  .img-ins {
+    width: 100%;
+    height: 150px;
+  }
+
+
+  .impor-salud {
+    margin: 20px auto;
+    padding: 20px;
+    margin-bottom: 50px; 
+  }
+
+
+  .instituto, .impor-salud {
+    animation-name: salud-aparecer; 
+  }
+}
